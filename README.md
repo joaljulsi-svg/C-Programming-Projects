@@ -1,23 +1,34 @@
+# C Programming Journey
 
-# C Programming Projects
+## About This Repository
+This repository documents my journey in learning the C programming language.
 
-Welcome to my C Programming Projects repository.
+It contains practical exercises, programming examples, and personal practice based on the book *How to Program C – Ninth Edition*.
 
-This repository contains programming exercises and projects developed while learning the C programming language.
+## Topics Covered
 
-## Topics
-
-- Basic C Programming
-- Conditional Statements
-- Loops
+- Basic Input and Output
+- Operators and Expressions
+- Selection Statements
+- Repetition Statements
 - Functions
-- Arrays
+- Recursion
+- Arrays and Multidimensional Arrays
+- Strings
 - Pointers
+
+## My Learning Approach
+
+For each topic, I aim to:
+1. Understand the programming concept.
+2. Write and test code examples.
+3. Practice solving programming problems.
+4. Improve my code and document what I learn.
 
 ## Goal
 
-To document my learning journey, improve my programming skills, and build practical projects.
+To strengthen my programming fundamentals, develop problem-solving skills, and build a practical programming portfolio.
 
-## Language
+---
 
-- C
+*This repository represents my learning progress and will be updated as I continue my C programming journey.*
